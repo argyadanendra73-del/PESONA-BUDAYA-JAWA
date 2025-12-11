@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail: Lutung Kasarung & Empat Raja</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ================================================= */
+        /* GAYA KHUSUS HALAMAN DETAIL (TATA LETAK GAMBAR DI ATAS) */
+        /* CSS ini sudah diupdate agar gambar tampil full width/besar */
+        /* ================================================= */
+
+        .event-detail-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: white;
+            /* PADDING DIATUR ULANG AGAR GAMBAR LEBIH MENYATU DENGAN SISI ATAS */
+            padding: 15px 30px 30px 30px; 
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Menghilangkan Grid agar konten bertumpuk */
+        .event-info-grid {
+            display: block; 
+            margin-top: 0;
+        }
+
+        /* Bagian Poster (Header) */
+        .event-poster {
+            text-align: center;
+            /* MARGIN DIHILANGKAN AGAR GAMBAR MENEMPEL */
+            margin-bottom: 0; 
+            overflow: hidden;
+            padding: 0; 
+        }
+        
+        .event-poster img {
+            width: 100%;
+            /* Hapus max-width agar gambar mengambil 100% lebar kontainer (900px) */
+            height: auto;
+            /* Hapus border-radius jika gambar ingin persegi sempurna seperti di contoh */
+            border-radius: 0; 
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* Judul dan Deskripsi Singkat */
+        .details-group {
+            /* TAMBAH JARAK DARI GAMBAR YANG SUDAH BESAR */
+            padding-left: 0;
+            padding-top: 30px; 
+        }
+
+        .details-group h1 {
+            margin-top: 0;
+            font-size: 2.2em;
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .details-group p.description-short {
+            margin-bottom: 25px;
+            line-height: 1.5;
+            text-align: center;
+        }
+
+        /* Daftar Detail (Jadwal, Lokasi) */
+        .detail-list {
+            max-width: 500px;
+            margin: 0 auto 20px auto;
+        }
+        
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 1em;
+        }
+        
+        .detail-item span {
+            margin-left: 10px;
+            color: var(--text-color);
+        }
+        
+        /* Gaya Icon Emoji */
+        .detail-item::before {
+            font-family: Arial, sans-serif;
+            font-size: 1.1em;
+            color: #E3523B; 
+            margin-right: 8px;
+            font-weight: bold;
+        }
+
+        .detail-item.date::before { content: "📅"; }
+        .detail-item.time::before { content: "⏱️"; }
+        .detail-item.audience::before { content: "👥"; }
+        .detail-item.location::before { content: "📍"; }
+
+
+        /* Area Tombol Reservasi */
+        .ticket-reservation-area {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap; 
+            gap: 15px;
+        }
+
+        .ticket-reservation-area h3 {
+            margin: 0;
+            font-size: 1.2em;
+            width: 100%;
+            text-align: center;
+        }
+
+        .ticket-button-group {
+            display: flex;
+            align-items: center;
+        }
+
+        .ticket-button {
+            display: inline-block;
+            background-color: #E3523B;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .ticket-button:hover {
+            background-color: #C7452D;
+        }
+        
+        /* Deskripsi Lengkap */
+        .event-description-section {
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid var(--secondary-color);
+        }
+        
+        .event-description-section h2 {
+            font-size: 1.5em;
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .event-description-section p {
+            text-align: justify;
+        }
+
+        /* Media Query untuk Mobile */
+        @media (max-width: 700px) {
+            .event-poster img { max-width: 100%; }
+            .ticket-reservation-area {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="logo">🇮🇩 Pesona Budaya Jawa</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="berita.html">Berita</a> 
+        <a href="galeri.html">Galeri</a>
+        <a href="kalender.html">Kalender</a> 
+        
+        <div class="dropdown">
+            <button class="dropbtn" onclick="toggleDropdown('kota-dropdown')">Kota ▼</button>
+            <div class="dropdown-content" id="kota-dropdown">
+                <a href="yogyakarta.html">Yogyakarta</a>
+                <a href="surakarta.html">Surakarta</a>
+                <a href="semarang.html">Semarang</a>
+                <a href="malang.html">Malang</a>
+                <a href="banyuwangi.html">Banyuwangi</a>
+                <a href="cirebon.html">Cirebon</a>
+                <a href="bandung.html">Bandung</a>
+                <a href="jakarta.html">Jakarta</a>
+            </div>
+        </div>
+        
+        <div class="dropdown" style="margin-left: 10px;">
+            <button class="dropbtn" onclick="toggleDropdown('nama-dropdown')">Nama ▼</button>
+            <div class="dropdown-content" id="nama-dropdown" style="right: 0; left: auto;">
+                <span class="dropdown-header">Anggota Tim:</span>
+                <span class="dropdown-item"><img src="images/abrar.jpg" alt="Foto Abrar" class="member-photo"> Abrar Rasyiq XII-1/01</span>
+                <span class="dropdown-item"><img src="images/argya.jpg" alt="Foto Argya" class="member-photo"> Argya Danendra XII-1/07</span>
+                <span class="dropdown-item"><img src="images/dimas.jpg" alt="Foto Dimas" class="member-photo"> Dimas Rakha XII-1/13</span>
+                <span class="dropdown-item"><img src="images/monang.jpg" alt="Foto Monang" class="member-photo"> Monang Juan XII-1/19</span>
+                <span class="dropdown-item"><img src="images/raka.jpg" alt="Foto Raka" class="member-photo"> Raka Susila XII-1/25</span>
+                <span class="dropdown-item"><img src="images/yohanes.jpg" alt="Foto Yohanes" class="member-photo"> Yohanes Gerwyn XII-1</span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="container">
+        <div class="event-detail-container">
+
+            <div class="event-poster">
+                <img src="images/event_3.jpg" alt="Poster Lutung Kasarung">
+            </div>
+
+            <div class="event-info-grid">
+                
+                <div class="details-group">
+                    <h1>Petualangan Baru di Panel Interaktif Galeri Indonesia Kaya: Lutung Kasarung & Empat Raja</h1>
+                    
+                    <p class="description-short">Jelajahi legenda Nusantara melalui panel interaktif imersif yang modern. Cocok untuk memperkenalkan cerita rakyat pada generasi muda.</p>
+                    
+                    <div class="detail-list">
+                        <div class="detail-item date">
+                            <span>Hingga 31 Desember 2025</span>
+                        </div>
+                        
+                        <div class="detail-item location">
+                            <span>Galeri Indonesia Kaya, Grand Indonesia, Jakarta</span>
+                        </div>
+
+                        <div class="detail-item audience">
+                            <span>Gratis / Semua Umur</span>
+                        </div>
+                    </div>
+
+                    <div class="ticket-reservation-area">
+                        <h3>Reservasi Tiket</h3>
+                        <div class="ticket-button-group">
+                            <span style="margin-right: 15px; font-size: 0.9em;">Reservasi diperlukan sebelum kunjungan</span>
+                            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdCHzblHIYvu4Qvnam2xucO4jXn5wCFqVOeCkmwjNT1-Kk6tA/viewform?usp=preview" class="ticket-button" target="_blank">Registrasi Gratis &gt;&gt;</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            
+            <div class="event-description-section">
+                <h2>Tentang Panel Interaktif</h2>
+                <p style="font-size: 1.05em; margin-bottom: 20px;">Panel interaktif ini merupakan inovasi dari Galeri Indonesia Kaya untuk menyajikan warisan budaya dan cerita rakyat dalam format yang menarik secara visual dan teknologi. Pengunjung dapat berinteraksi langsung dengan layar sentuh untuk menelusuri kisah lengkap **Lutung Kasarung** dari Jawa Barat dan legenda **Empat Raja** dari timur Indonesia.</p>
+                
+                <p style="font-size: 1.05em; margin-top: 10px;">Panel ini tersedia untuk dikunjungi setiap jam operasional Galeri. Masuk gratis, namun reservasi slot waktu kunjungan wajib dilakukan melalui platform resmi Galeri Indonesia Kaya.</p>
+            </div>
+
+            <a href="kalender.html" style="display: block; margin-top: 30px; text-align: center; color: var(--primary-color); font-weight: 600;">&larr; Kembali ke Kalender Kegiatan</a>
+
+        </div>
+    </main>
+
+    <footer><p>&copy; 2025 Pesona Budaya Jawa.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandung</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">🇮🇩 Pesona Budaya Jawa</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="berita.html">Berita</a> 
+        <a href="galeri.html">Galeri</a>
+        <a href="kalender.html">Kalender</a> 
+        
+        <div class="dropdown">
+            <button class="dropbtn" onclick="toggleDropdown('kota-dropdown')">Kota ▼</button>
+            <div class="dropdown-content" id="kota-dropdown">
+                <a href="yogyakarta.html">Yogyakarta</a>
+                <a href="surakarta.html">Surakarta</a>
+                <a href="semarang.html">Semarang</a>
+                <a href="malang.html">Malang</a>
+                <a href="banyuwangi.html">Banyuwangi</a>
+                <a href="cirebon.html">Cirebon</a>
+                <a href="bandung.html">Bandung</a>
+                <a href="jakarta.html">Jakarta</a>
+            </div>
+        </div>
+        
+        <div class="dropdown" style="margin-left: 10px;">
+            <button class="dropbtn" onclick="toggleDropdown('nama-dropdown')">Nama ▼</button>
+            <div class="dropdown-content" id="nama-dropdown" style="right: 0; left: auto;">
+                <span class="dropdown-header">Anggota Tim:</span>
+                <span class="dropdown-item"><img src="images/abrar.jpg" alt="Foto Abrar" class="member-photo"> Abrar Rasyiq XII-1/01</span>
+                <span class="dropdown-item"><img src="images/argya.jpg" alt="Foto Argya" class="member-photo"> Argya Danendra XII-1/07</span>
+                <span class="dropdown-item"><img src="images/dimas.jpg" alt="Foto Dimas" class="member-photo"> Dimas Rakha XII-1/13</span>
+                <span class="dropdown-item"><img src="images/monang.jpg" alt="Foto Monang" class="member-photo"> Monang Juan XII-1/19</span>
+                <span class="dropdown-item"><img src="images/raka.jpg" alt="Foto Raka" class="member-photo"> Raka Susila XII-1/25</span>
+                <span class="dropdown-item"><img src="images/yohanes.jpg" alt="Foto Yohanes" class="member-photo"> Yohanes Gerwyn XII-1</span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+    <main class="container city-detail-main">
+        <section class="city-hero-detail">
+            <img src="images/bandung_main.jpg" alt="Pemandangan Semarang" class="city-main-image">
+            <h1 class="city-title-overlay">Bandung: Kota Kembang</h1>
+        </section>
+
+        <section class="city-description-section">
+            <div class="description-box">
+                <h2>Perpaduan Tradisi Sunda</h2>
+                <p>Budaya Bandung adalah perpaduan unik antara tradisi Sunda yang kental (kesenian seperti Angklung, Jaipongan, Wayang Golek, Reak, dan upacara adat) dengan semangat kreativitas urban modern, menjadikannya pusat seni, desain, dan kuliner inovatif, sering disebut "Kota Kembang" dan "Kota Kreatif" yang kaya akan sejarah kolonial (Braga) serta komunitas seni (Kampung Cikukang) dan inovasi kuliner kekinian (Seblak, Cireng).</p>
+                
+                <h3>Fokus Utama Budaya:</h3>
+                <div class="feature-grid">
+                    <div class="feature-item"><h4>Seni, Musik Tradisional Sunda</h4><p>Seni dan Musik Tradisional Sunda (Karawitan Sunda) kaya akan alat musik ikonik seperti Angklung, Gamelan (Degung, Salendro), Kecapi, Suling (Bambu Tamiang), Kendang, Calung, Tarawangsa, dan Tarompét, yang mencerminkan kearifan lokal, spiritualitas, dan identitas budaya Jawa Barat</p></div>
+                    <div class="feature-item"><h4>Bahasa dan Adat Istiadat Sunda</h4><p>Penggunaan bahasa Sunda yang kuat dalam kehidupan sehari-hari. Nilai "someah" (ramah), "sopan santun", dan "gotong royong". Tradisi upacara adat seperti seren taun, ngalaksa.</p></div>
+                    <div class="feature-item"><h4>Arsitektur & Kreativitas Urban</h4><p>Arsitektur dan kreativitas urban Bandung terwujud dalam perpaduan warisan kolonial, modernisasi, dan inovasi ekonomi kreatif, dengan ikon seperti Gedung Sate dan Jembatan Pasupati.</p></div>
+                </div>
+            </div>
+            
+            <aside class="sidebar-info">
+                <h4>Fakta Budaya Cepat</h4>
+                <ul>
+                    <li><strong>Suku Dominan:</strong> Suku Sunda</li>
+                    <li><strong>Peninggalan Bersejarah:</strong> Gedung Sate</li>
+                    <li><strong>Kuliner Ikonik:</strong> Batagor, Siomay Bandung</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2025 Pesona Budaya Jawa. Data untuk Semarang.</p></footer>
+    <script src="script.js"></script>
+</body>
+</html>

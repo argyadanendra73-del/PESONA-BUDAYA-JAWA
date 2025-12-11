@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri Foto & Video - Pesona Budaya Jawa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">🇮🇩 Pesona Budaya Jawa</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="berita.html">Berita</a>
+        <a href="galeri.html" class="active">Galeri</a> 
+        <a href="kalender.html">Kalender</a>
+
+        <div class="dropdown">
+            <button class="dropbtn" onclick="toggleDropdown('kota-dropdown')">Kota ▼</button>
+            <div class="dropdown-content" id="kota-dropdown">
+                <a href="yogyakarta.html">Yogyakarta</a>
+                <a href="surakarta.html">Surakarta</a>
+                <a href="semarang.html">Semarang</a>
+                <a href="malang.html">Malang</a>
+                <a href="banyuwangi.html">Banyuwangi</a>
+                <a href="cirebon.html">Cirebon</a>
+                <a href="bandung.html">Bandung</a>
+                <a href="jakarta.html">Jakarta</a>
+            </div>
+        </div>
+        
+        <div class="dropdown" style="margin-left: 10px;">
+            <button class="dropbtn" onclick="toggleDropdown('nama-dropdown')">Nama ▼</button>
+            <div class="dropdown-content" id="nama-dropdown" style="right: 0; left: auto;">
+                <span class="dropdown-header">Anggota Tim:</span>
+                <span class="dropdown-item"><img src="images/abrar.jpg" alt="Foto Abrar" class="member-photo"> Abrar Rasyiq XII-1/01</span>
+                <span class="dropdown-item"><img src="images/argya.jpg" alt="Foto Argya" class="member-photo"> Argya Danendra XII-1/07</span>
+                <span class="dropdown-item"><img src="images/dimas.jpg" alt="Foto Dimas" class="member-photo"> Dimas Rakha XII-1/13</span>
+                <span class="dropdown-item"><img src="images/monang.jpg" alt="Foto Monang" class="member-photo"> Monang Juan XII-1/19</span>
+                <span class="dropdown-item"><img src="images/raka.jpg" alt="Foto Raka" class="member-photo"> Raka Susila XII-1/25</span>
+                <span class="dropdown-item"><img src="images/yohanes.jpg" alt="Foto Yohanes" class="member-photo"> Yohanes Gerwyn XII-1</span>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<div class="container">
+    <main class="content-full-width"> 
+        <h1 style="text-align: center; margin-bottom: 40px;">Galeri Visual Warisan Jawa</h1>
+
+        <section class="photo-section">
+            <h2>Album Foto Dokumentasi</h2>
+            <div class="galeri-grid">
+                
+                <div class="galeri-item" onclick="openLightbox(1)">
+                    <img src="images/galeri-01-kecil.jpg" alt="Tari Bedhaya Ketawang">
+                    <div class="galeri-overlay">Tari Bedhaya Ketawang (Yogyakarta)</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(2)">
+                    <img src="images/galeri-02-kecil.jpg" alt="Kerajinan Batik Tulis">
+                    <div class="galeri-overlay">Kerajinan Batik Tulis (Surakarta)</div>
+                </div>
+                
+                <div class="galeri-item" onclick="openLightbox(3)">
+                    <img src="images/galeri-03-kecil.jpg" alt="Pertunjukan Wayang">
+                    <div class="galeri-overlay">Pertunjukan Wayang Kulit</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(4)">
+                    <img src="images/galeri-04-kecil.jpg" alt="Candi Borobudur">
+                    <div class="galeri-overlay">Candi Borobudur (Magelang)</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(5)">
+                    <img src="images/galeri-05-kecil.jpg" alt="Seni Reog Ponorogo">
+                    <div class="galeri-overlay">Seni Reog Ponorogo</div>
+                </div>
+                
+                <div class="galeri-item" onclick="openLightbox(6)">
+                    <img src="images/galeri-06-kecil.jpg" alt="Tari Topeng Cirebon">
+                    <div class="galeri-overlay">Tari Topeng Cirebon</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(7)">
+                    <img src="images/galeri-07-kecil.jpg" alt="Upacara Adat Kasada">
+                    <div class="galeri-overlay">Upacara Adat Kasada (Bromo)</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(8)">
+                    <img src="images/galeri-08-kecil.jpg" alt="Alun-Alun Solo">
+                    <div class="galeri-overlay">Suasana Alun-Alun Solo</div>
+                </div>
+                
+                <div class="galeri-item" onclick="openLightbox(9)">
+                    <img src="images/galeri-09-kecil.jpg" alt="Seni Karawitan">
+                    <div class="galeri-overlay">Seni Karawitan/Gamelan</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(10)">
+                    <img src="images/galeri-10-kecil.jpg" alt="Grebeg Maulud">
+                    <div class="galeri-overlay">Prosesi Grebeg Maulud</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(11)">
+                    <img src="images/galeri-11-kecil.jpg" alt="Keris Jawa">
+                    <div class="galeri-overlay">Keris Pusaka Jawa</div>
+                </div>
+
+                <div class="galeri-item" onclick="openLightbox(12)">
+                    <img src="images/galeri-12-kecil.jpg" alt="Pasar Tradisional">
+                    <div class="galeri-overlay">Pasar Klewer (Pusat Kain)</div>
+                </div>
+                
+            </div>
+        </section>
+        
+<section class="video-section" style="margin-top: 50px;">
+    <h2>Video Dokumenter Pilihan</h2>
+    <div class="galeri-grid">
+
+        <div class="galeri-item">
+            <iframe 
+                width="100%" 
+                height="250" 
+                src="https://www.youtube.com/embed/9R8v3hCthBs" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+            <div class="galeri-overlay">Upacara Adat Tedak Siten (Turun Tanah)</div>
+        </div>
+        
+        <div class="galeri-item">
+            <iframe 
+                width="100%" 
+                height="250" 
+                src="https://www.youtube.com/embed/o9frtlGDmd8" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+            <div class="galeri-overlay">Mengenal Budaya Suku Osing (Banyuwangi)</div>
+        </div>
+
+        <div class="galeri-item">
+            <iframe 
+                width="100%" 
+                height="250" 
+                src="https://www.youtube.com/embed/WAtYi8yRsJU" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+            <div class="galeri-overlay">Sejarah dan Filosofi Tari Bedhaya</div>
+        </div>
+        
+        <div class="galeri-item">
+            <iframe 
+                width="100%" 
+                height="250" 
+                src="https://www.youtube.com/embed/91hed_z7EoY" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+            <div class="galeri-overlay">Eksotisme Budaya Suku Tengger (Bromo)</div>
+        </div>
+        
+        <div class="galeri-item">
+            <iframe 
+                width="100%" 
+                height="250" 
+                src="https://www.youtube.com/embed/7F5AYVkiOrE" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+            <div class="galeri-overlay">Perjanjian Giyanti (Sejarah Pembagian Jawa)</div>
+        </div>
+        
+        <div class="galeri-item">
+            <iframe 
+                width="100%" 
+                height="250" 
+                src="https://www.youtube.com/embed/FCi9zO2QtXo" 
+                frameborder="0" 
+                allowfullscreen>
+            </iframe>
+            <div class="galeri-overlay">Karawitan: Seni Musik Tradisional Jawa</div>
+        </div>
+
+    </div>
+</section>
+    </main>
+</div>
+
+<div id="myLightbox" class="lightbox">
+    <span class="close cursor" onclick="closeLightbox()">&times;</span>
+    <div class="lightbox-content">
+        
+        <img id="lightboxImage" class="lightbox-image" src="" alt="">
+        
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        
+        <div id="caption" class="caption-container"></div>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2025 Pesona Budaya Jawa. Proyek Desain Web.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
